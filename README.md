@@ -3,6 +3,7 @@
 An ever-growing list of tools to tinker with containers.
 
 ## Project
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: verifies OCI image artifacts by SHA-256 digest + size, content-addressed store, verified rootfs assembly. 0.8 MB static binary, no daemon (MIT).
 
 Not an [awesome-docker](https://github.com/veggiemonk/awesome-docker) list. Instead of being a beginner-focused all-encompassing list of resources to get into containers, this project will be collecting links to (and thoughts about):
 
